@@ -1,0 +1,16 @@
+{
+  "name": "安放记 · 家庭收纳",
+  "short_name": "安放记",
+  "description": "位置 → 收纳点 → 物品，家里的每样东西都有它的位置。数据只保存在本机。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f6f2",
+  "theme_color": "#466653",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
